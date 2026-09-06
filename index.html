@@ -1,0 +1,1320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>DBUU Official App | DBUU Buddy AI Integration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Phone Frame for Realistic Mobile App Pitch -->
+  <div class="phone-wrapper">
+    <div class="device-shell">
+      
+      <!-- Top Mobile Status Bar (Matches 9:41 / 5G / 34% from screenshot) -->
+      <div class="status-bar" id="statusBar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <!-- 5G indicator -->
+          <span class="status-badge-5g">5G</span>
+          <!-- Signal Icon -->
+          <svg class="status-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L12 22l7.03-4.39C20.26 16.07 21 14.12 21 12c0-4.97-4.03-9-9-9zm0 2c3.87 0 7 3.13 7 7 0 1.5-.47 2.89-1.28 4.04L12 19.34l-5.72-3.3C5.47 14.89 5 13.5 5 12c0-3.87 3.13-7 7-7z"/></svg>
+          <!-- Wifi Icon -->
+          <svg class="status-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg>
+          <!-- Battery with 34% -->
+          <div class="battery-pill">
+            <span class="battery-pct">34</span>
+            <div class="battery-icon"><div class="battery-level"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- APP CONTENT CONTAINER -->
+      <div class="app-viewport">
+        
+        <!-- ============================================== -->
+        <!-- SCREEN 1: UNIVERSITY HOME SCREEN (Image 1 & 2) -->
+        <!-- ============================================== -->
+        <section class="screen active" id="screen-home">
+          <!-- University Header -->
+          <header class="univ-header">
+            <div class="student-profile-header">
+              <div class="avatar-ring">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80" alt="Sahil" class="student-avatar" id="homeAvatar">
+              </div>
+              <div class="student-greeting">
+                <small>HELLO</small>
+                <strong>SAHIL</strong>
+              </div>
+            </div>
+            <div class="univ-header-actions">
+              <button class="icon-btn" data-go="search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+              <button class="icon-btn" data-go="updates" title="Notifications">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                <span class="badge-dot"></span>
+              </button>
+              <button class="icon-btn" data-go="chat" title="Messages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></button>
+              <button class="icon-btn" id="headerMenuBtn" title="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+            </div>
+          </header>
+
+          <div class="screen-scroll">
+            <!-- Festival / Campus Announcement Carousel -->
+            <div class="fest-banner">
+              <div class="fest-content">
+                <span class="fest-tag">SPECIAL CELEBRATION</span>
+                <h3 class="fest-title">श्री कृष्ण जन्माष्टमी</h3>
+                <p class="fest-sub">Dev Bhoomi Campus wishes everyone a blessed festival.</p>
+              </div>
+              <div class="fest-art">
+                <span class="fest-emoji">🪈🦚✨</span>
+              </div>
+            </div>
+
+            <!-- Frequently Used Section -->
+            <div class="section-card">
+              <h2 class="card-heading">Frequently Used</h2>
+              <div class="quick-icons-grid">
+                <button class="feature-tile" data-go="attendance-detail">
+                  <div class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M9 16l2 2 4-4"/></svg></div>
+                  <span>Today Attendance</span>
+                </button>
+                <button class="feature-tile" data-go="timetable">
+                  <div class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="10" y1="4" x2="10" y2="22"/></svg></div>
+                  <span>Timetable</span>
+                </button>
+                <button class="feature-tile" data-go="updates">
+                  <div class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><circle cx="8" cy="14" r="1.5"/><circle cx="12" cy="14" r="1.5"/><circle cx="16" cy="14" r="1.5"/><circle cx="8" cy="18" r="1.5"/><circle cx="12" cy="18" r="1.5"/><circle cx="16" cy="18" r="1.5"/></svg></div>
+                  <span>Calendar</span>
+                </button>
+                <button class="feature-tile" data-go="attendance-detail">
+                  <div class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 8 8 9"/></svg></div>
+                  <span>Semester Attendance</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- ⭐ FEATURE CARD: DBUU BUDDY (NEW FEATURE ADDED) ⭐ -->
+            <div class="dbuu-buddy-promo-card" data-go="buddy-home">
+              <div class="buddy-promo-left">
+                <div class="buddy-bot-avatar">
+                  <div class="robot-face">
+                    <div class="robot-ear left"></div>
+                    <div class="robot-head">
+                      <div class="robot-eyes">
+                        <span class="eye"></span>
+                        <span class="eye"></span>
+                      </div>
+                      <div class="robot-smile"></div>
+                    </div>
+                    <div class="robot-ear right"></div>
+                  </div>
+                </div>
+                <div class="buddy-promo-info">
+                  <div class="buddy-title-row">
+                    <h3>DBUU Buddy</h3>
+                    <span class="new-badge">New</span>
+                  </div>
+                  <p>Your AI Assistant</p>
+                </div>
+              </div>
+              <div class="buddy-promo-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+              </div>
+            </div>
+
+            <!-- Attendance Ring Card -->
+            <div class="section-card attendance-card">
+              <div class="attendance-donut">
+                <svg viewBox="0 0 36 36" class="circular-chart">
+                  <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                  <path class="circle" stroke-dasharray="82.14, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                </svg>
+                <div class="donut-center">
+                  <strong>82.14%</strong>
+                </div>
+              </div>
+              <div class="attendance-text">
+                <h3>Attendance</h3>
+                <p>Eligible for Mid-Semester Examinations</p>
+              </div>
+            </div>
+
+            <!-- Today's Schedule Card -->
+            <div class="section-card schedule-card">
+              <div class="schedule-header">
+                <div>
+                  <h2 class="card-heading">Today's Schedule</h2>
+                  <p class="subtext">3 lectures & 1 practical lab remaining</p>
+                </div>
+                <div class="schedule-calendar-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg>
+                </div>
+              </div>
+              <div class="schedule-item-preview">
+                <div class="schedule-time-badge">10:00 AM</div>
+                <div class="schedule-info">
+                  <strong>Design & Analysis of Algorithms</strong>
+                  <small>Block B · Room 204 · Prof. Sharma</small>
+                </div>
+                <span class="live-pill">Upcoming</span>
+              </div>
+              <div class="carousel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+            </div>
+
+            <!-- Academic Services Grid (from real app screenshot) -->
+            <div class="section-card">
+              <h2 class="card-heading">Academic</h2>
+              <div class="academic-grid">
+                <button class="academic-tile" data-go="timetable">
+                  <div class="academic-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="10" y1="4" x2="10" y2="22"/></svg></div>
+                  <span>Timetable</span>
+                </button>
+                <button class="academic-tile" data-go="updates">
+                  <div class="academic-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+                  <span>Calendar</span>
+                </button>
+                <button class="academic-tile" data-go="places">
+                  <div class="academic-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+                  <span>Course Plan</span>
+                </button>
+                <button class="academic-tile" data-go="procedures">
+                  <div class="academic-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg></div>
+                  <span>Assignment</span>
+                </button>
+                <button class="academic-tile" data-go="attendance-detail">
+                  <div class="academic-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></div>
+                  <span>Attendance</span>
+                </button>
+                <button class="academic-tile" data-go="procedures">
+                  <div class="academic-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M7 15h10M7 11h6"/></svg></div>
+                  <span>Student Leave</span>
+                </button>
+                <button class="academic-tile" data-go="contacts">
+                  <div class="academic-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+                  <span>Mentor Counselling</span>
+                </button>
+                <button class="academic-tile" data-go="contacts">
+                  <div class="academic-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0"/></svg></div>
+                  <span>Class Teacher</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- University Footer Note -->
+            <div class="demo-footer-note">
+              <div class="safety-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span>Your data is safe and secure with DBUU</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================== -->
+        <!-- SCREEN 2: DBUU BUDDY HOME (Image 1 - Screen 2) -->
+        <!-- ============================================== -->
+        <section class="screen" id="screen-buddy-home">
+          <header class="sub-header">
+            <button class="back-arrow-btn" data-go="home" aria-label="Back to home">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <h1 class="sub-header-title">DBUU Buddy</h1>
+            <button class="menu-dots-btn" aria-label="More options">
+              <svg viewBox="0 0 24 24" fill="#003366"><circle cx="12" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="18" r="2"/></svg>
+            </button>
+          </header>
+
+          <div class="screen-scroll">
+            <div class="buddy-hero-greeting">
+              <h2>Hi Sahil! 👋</h2>
+              <p>How can I help you today?</p>
+            </div>
+
+            <!-- Fast Ask Bar -->
+            <div class="buddy-ask-box">
+              <input type="text" id="buddyHomeInput" placeholder="Type your question…" autocomplete="off">
+              <button class="send-circle-btn" id="buddyHomeSendBtn" aria-label="Ask Buddy">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+
+            <!-- 4 Grid Features -->
+            <div class="buddy-cards-grid">
+              <!-- 1. Ask DBUU Buddy -->
+              <div class="buddy-card" data-go="chat">
+                <div class="bcard-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+                <div class="bcard-text">
+                  <h3>Ask DBUU Buddy</h3>
+                  <p>Ask any question</p>
+                </div>
+              </div>
+
+              <!-- 2. Find a Place -->
+              <div class="buddy-card" data-go="places">
+                <div class="bcard-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                <div class="bcard-text">
+                  <h3>Find a Place</h3>
+                  <p>Navigate campus</p>
+                </div>
+              </div>
+
+              <!-- 3. Procedures -->
+              <div class="buddy-card" data-go="procedures">
+                <div class="bcard-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
+                <div class="bcard-text">
+                  <h3>Procedures</h3>
+                  <p>Steps & documents</p>
+                </div>
+              </div>
+
+              <!-- 4. Who to Contact -->
+              <div class="buddy-card" data-go="contacts">
+                <div class="bcard-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                <div class="bcard-text">
+                  <h3>Who to Contact?</h3>
+                  <p>Find the right person</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Important Updates Wide Card -->
+            <div class="buddy-wide-card" data-go="updates">
+              <div class="bwide-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              </div>
+              <div class="bwide-text">
+                <h3>Important Updates</h3>
+                <p>Notices & Announcements</p>
+              </div>
+              <div class="bwide-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#777985" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+              </div>
+            </div>
+
+            <!-- Fresher Tips Strip -->
+            <div class="fresher-tip-card">
+              <div class="tip-badge">FRESHER GUIDE</div>
+              <h4>New to DBUU Campus?</h4>
+              <p>Check out our step-by-step onboarding guide: ERP setup, ID card pickup, hostel allotment, and library access.</p>
+              <button class="tip-btn" data-go="procedures">View Checklist &rarr;</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================== -->
+        <!-- SCREEN 3: CHAT WITH DBUU BUDDY (Image 1 - Screen 3) -->
+        <!-- ============================================== -->
+        <section class="screen" id="screen-chat">
+          <header class="sub-header chat-header">
+            <button class="back-arrow-btn" data-go="home" aria-label="Back to home">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="chat-header-info">
+              <h1 class="sub-header-title">DBUU Buddy</h1>
+              <span class="bot-online-indicator">● Online · AI Assistant</span>
+            </div>
+            <button class="menu-dots-btn" id="clearChatBtn" title="Reset Chat">
+              <svg viewBox="0 0 24 24" fill="#003366"><circle cx="12" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="18" r="2"/></svg>
+            </button>
+          </header>
+
+          <div class="chat-messages-container" id="chatMessages">
+            <!-- Bot Welcome Card -->
+            <div class="chat-welcome-box">
+              <div class="big-robot-avatar">
+                <div class="robot-face mini">
+                  <div class="robot-ear left"></div>
+                  <div class="robot-head">
+                    <div class="robot-eyes"><span class="eye"></span><span class="eye"></span></div>
+                    <div class="robot-smile"></div>
+                  </div>
+                  <div class="robot-ear right"></div>
+                </div>
+              </div>
+              <h3>Hi Sahil! 👋</h3>
+              <p>I'm DBUU Buddy, your AI assistant.<br>How can I help you today?</p>
+            </div>
+
+            <!-- Pre-populated Example Conversation from Image 1 -->
+            <!-- User Message -->
+            <div class="chat-row user-row">
+              <div class="chat-bubble user-bubble">
+                <p>Where do I submit bonafide certificate?</p>
+                <div class="bubble-meta">10:10 AM <span class="read-ticks">✓✓</span></div>
+              </div>
+            </div>
+
+            <!-- Bot Response with Rich Action Buttons -->
+            <div class="chat-row bot-row">
+              <div class="bot-avatar-tiny">
+                <div class="robot-face nano">
+                  <div class="robot-head">
+                    <div class="robot-eyes"><span class="eye"></span><span class="eye"></span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="chat-bubble bot-bubble">
+                <p class="bot-primary-text">You can apply for Bonafide Certificate through the Student Administration Office.</p>
+                
+                <div class="info-meta-card">
+                  <div class="meta-line">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>Administration Block, Ground Floor</span>
+                  </div>
+                  <div class="meta-line">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <span>10:00 AM – 4:00 PM (Mon to Fri)</span>
+                  </div>
+                </div>
+
+                <p class="action-prompt">What would you like to do?</p>
+                
+                <!-- 3 Action Buttons from Mockup -->
+                <div class="rich-actions-list">
+                  <button class="rich-action-btn" data-go="procedures" data-proc-id="bonafide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg>
+                    <span>View Procedure</span>
+                  </button>
+                  <button class="rich-action-btn" data-go="places" data-place-id="admin-block">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                    <span>Get Directions</span>
+                  </button>
+                  <button class="rich-action-btn" data-go="contacts" data-contact-dept="admin">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>Contact Office</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Typing indicator bubble (hidden by default) -->
+          <div class="chat-typing-row" id="chatTypingRow" style="display:none;">
+            <div class="bot-avatar-tiny">
+              <div class="robot-face nano"><div class="robot-head"><div class="robot-eyes"><span class="eye"></span><span class="eye"></span></div></div></div>
+            </div>
+            <div class="chat-bubble bot-bubble typing-bubble">
+              <div class="typing-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <small>DBUU Buddy is thinking…</small>
+            </div>
+          </div>
+
+          <!-- Suggested Chips Carousel (Expanded for Freshers) -->
+          <div class="chat-chips-slider">
+            <button class="chat-chip" data-quick="Where to go on campus?">🗺️ Where to go?</button>
+            <button class="chat-chip" data-quick="Who to contact for help?">☎️ Who to contact?</button>
+            <button class="chat-chip" data-quick="Where is Central Library?">📚 Library Location & Hours</button>
+            <button class="chat-chip" data-quick="Where is CSE Department and Labs?">💻 CSE Labs & HOD</button>
+            <button class="chat-chip" data-quick="Hostel warden number">🏢 Hostel Warden</button>
+            <button class="chat-chip" data-quick="Where is Exam Cell?">📍 Exam Cell</button>
+            <button class="chat-chip" data-quick="How to pay semester fees?">💳 Fee Payment</button>
+            <button class="chat-chip" data-quick="Bus routes and transport help">🚌 Bus Routes</button>
+            <button class="chat-chip" data-quick="Campus Medical Room and Emergency">🩺 Medical Room</button>
+            <button class="chat-chip" data-quick="What is the dress code and uniform?">👕 Dress Code</button>
+            <button class="chat-chip" data-quick="What is the attendance criteria?">📊 Attendance Rules</button>
+            <button class="chat-chip" data-quick="Anti ragging helpline">🛡️ Anti-Ragging</button>
+          </div>
+
+          <!-- Chat Input Bar -->
+          <div class="chat-input-toolbar">
+            <input type="text" id="chatTextInput" placeholder="Ask Buddy anything about DBUU…" autocomplete="off">
+            <button class="chat-send-btn" id="chatSendBtn" aria-label="Send message">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <!-- ============================================== -->
+        <!-- SCREEN 4: FIND A PLACE (WHERE TO GO & MAP)     -->
+        <!-- ============================================== -->
+        <section class="screen" id="screen-places">
+          <header class="sub-header">
+            <button class="back-arrow-btn" data-go="buddy-home" aria-label="Back">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <h1 class="sub-header-title" id="placesHeaderTitle">Find a Place</h1>
+            <button class="places-view-switch-btn" id="placesViewToggleBtn" title="Switch View">
+              <span id="placesToggleIcon">🗺️ Map</span>
+            </button>
+          </header>
+
+          <!-- Top View Selector: [Where to Go (Directory)] vs [Campus Map] -->
+          <div class="places-mode-tabs">
+            <button class="places-mode-btn active" id="btnPlacesDirectory">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+              <span>Where to Go</span>
+            </button>
+            <button class="places-mode-btn" id="btnPlacesMap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/></svg>
+              <span>Visual Campus Map</span>
+            </button>
+          </div>
+
+          <!-- ============================================ -->
+          <!-- MODE 1: "WHERE TO GO?" DIRECTORY & SUGGESTIONS -->
+          <!-- ============================================ -->
+          <div class="places-directory-container screen-scroll" id="placesDirectoryView">
+            
+            <div class="where-to-go-hero">
+              <h2>Where to go?</h2>
+              <p>Explore departments, lecture blocks, labs, food & hostels. Tap any place for walking directions or to view on map.</p>
+              
+              <div class="where-search-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#777985" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" id="whereSearchInput" placeholder="Search: CSE, Library, Exam Cell, Mess, Warden…">
+              </div>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="places-pills-bar" id="placesPillsBar">
+              <button class="place-filter-pill active" data-cat="all">All Places</button>
+              <button class="place-filter-pill" data-cat="academic">Academic</button>
+              <button class="place-filter-pill" data-cat="admin">Admin & Exams</button>
+              <button class="place-filter-pill" data-cat="food">Food & Mess</button>
+              <button class="place-filter-pill" data-cat="hostel">Hostels</button>
+              <button class="place-filter-pill" data-cat="health">Health & Sports</button>
+            </div>
+
+            <!-- List of Suggested Important Places -->
+            <div class="important-places-list" id="importantPlacesList">
+              
+              <!-- 1. Exam Cell -->
+              <div class="place-card" data-cat="admin" data-place="exam-cell">
+                <div class="place-card-header">
+                  <div class="place-badge admin">Exams & Degrees</div>
+                  <span class="place-hours">10:00 AM – 5:00 PM</span>
+                </div>
+                <div class="place-card-body">
+                  <div class="place-main-icon">📝</div>
+                  <div class="place-card-texts">
+                    <h3>Examination Cell (COE)</h3>
+                    <p class="place-loc">📍 Block B, Ground Floor · Room 104</p>
+                    <p class="place-desc">Controller of Examinations, date-sheets, admit cards, marksheet verification & revaluation.</p>
+                  </div>
+                </div>
+                <div class="place-card-actions">
+                  <button class="place-btn-dir" data-action="dir" data-place="exam-cell">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                    <span>Get Directions</span>
+                  </button>
+                  <button class="place-btn-map" data-action="map" data-place="exam-cell">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/></svg>
+                    <span>View on Map</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 2. Central Library -->
+              <div class="place-card" data-cat="academic" data-place="library">
+                <div class="place-card-header">
+                  <div class="place-badge academic">Study & Research</div>
+                  <span class="place-hours">8:00 AM – 8:00 PM</span>
+                </div>
+                <div class="place-card-body">
+                  <div class="place-main-icon">📚</div>
+                  <div class="place-card-texts">
+                    <h3>Central Knowledge Center (Library)</h3>
+                    <p class="place-loc">📍 Block C, 1st & 2nd Floor</p>
+                    <p class="place-desc">50,000+ textbooks, digital IEEE papers, high-speed WiFi, silent reading zones & discussion rooms.</p>
+                  </div>
+                </div>
+                <div class="place-card-actions">
+                  <button class="place-btn-dir" data-action="dir" data-place="library">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                    <span>Get Directions</span>
+                  </button>
+                  <button class="place-btn-map" data-action="map" data-place="library">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/></svg>
+                    <span>View on Map</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 3. School of Computing (CSE) -->
+              <div class="place-card" data-cat="academic" data-place="academic-block">
+                <div class="place-card-header">
+                  <div class="place-badge academic">Engineering & IT</div>
+                  <span class="place-hours">8:45 AM – 4:30 PM</span>
+                </div>
+                <div class="place-card-body">
+                  <div class="place-main-icon">💻</div>
+                  <div class="place-card-texts">
+                    <h3>School of Computing (CSE Department)</h3>
+                    <p class="place-loc">📍 Block A & B, Floors 1–3</p>
+                    <p class="place-desc">CSE lecture halls, AI/ML Labs, Computer Center (G-Floor), and HOD Office (Room 210, 2nd Floor).</p>
+                  </div>
+                </div>
+                <div class="place-card-actions">
+                  <button class="place-btn-dir" data-action="dir" data-place="academic-block">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                    <span>Get Directions</span>
+                  </button>
+                  <button class="place-btn-map" data-action="map" data-place="academic-block">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/></svg>
+                    <span>View on Map</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 4. Administration & Registrar -->
+              <div class="place-card" data-cat="admin" data-place="admin-block">
+                <div class="place-card-header">
+                  <div class="place-badge admin">Registrar & Services</div>
+                  <span class="place-hours">10:00 AM – 4:00 PM</span>
+                </div>
+                <div class="place-card-body">
+                  <div class="place-main-icon">🏛️</div>
+                  <div class="place-card-texts">
+                    <h3>Student Administration & Registrar</h3>
+                    <p class="place-loc">📍 Admin Block, Ground Floor</p>
+                    <p class="place-desc">Bonafide Certificate counter, ID card verification, admissions cell, and official student documents.</p>
+                  </div>
+                </div>
+                <div class="place-card-actions">
+                  <button class="place-btn-dir" data-action="dir" data-place="admin-block">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                    <span>Get Directions</span>
+                  </button>
+                  <button class="place-btn-map" data-action="map" data-place="admin-block">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/></svg>
+                    <span>View on Map</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 5. Student Cafeteria -->
+              <div class="place-card" data-cat="food" data-place="cafeteria">
+                <div class="place-card-header">
+                  <div class="place-badge food">Food Court</div>
+                  <span class="place-hours">8:30 AM – 7:30 PM</span>
+                </div>
+                <div class="place-card-body">
+                  <div class="place-main-icon">🍱</div>
+                  <div class="place-card-texts">
+                    <h3>Student Cafeteria & Food Court</h3>
+                    <p class="place-loc">📍 Central Campus Hub (Near Sports Arena)</p>
+                    <p class="place-desc">Multi-cuisine snacks, meals, thalis, juice corner, Nescafe kiosk, and shaded student hangout.</p>
+                  </div>
+                </div>
+                <div class="place-card-actions">
+                  <button class="place-btn-dir" data-action="dir" data-place="cafeteria">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                    <span>Get Directions</span>
+                  </button>
+                  <button class="place-btn-map" data-action="map" data-place="cafeteria">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/></svg>
+                    <span>View on Map</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 6. Chief Hostel Warden -->
+              <div class="place-card" data-cat="hostel" data-place="hostel">
+                <div class="place-card-header">
+                  <div class="place-badge hostel">Hostels & Living</div>
+                  <span class="place-hours">9:00 AM – 7:00 PM</span>
+                </div>
+                <div class="place-card-body">
+                  <div class="place-main-icon">🏠</div>
+                  <div class="place-card-texts">
+                    <h3>Hostel Complex & Chief Warden Office</h3>
+                    <p class="place-loc">📍 North Campus · Alaknanda Block 1 Foyer</p>
+                    <p class="place-desc">Boys Hostels (BH1–BH4), Girls Hostels (GH1–GH2), Warden office, mess registry, and gate-pass approval.</p>
+                  </div>
+                </div>
+                <div class="place-card-actions">
+                  <button class="place-btn-dir" data-action="dir" data-place="hostel">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                    <span>Get Directions</span>
+                  </button>
+                  <button class="place-btn-map" data-action="map" data-place="hostel">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/></svg>
+                    <span>View on Map</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 7. Health Center / Medical Room -->
+              <div class="place-card" data-cat="health" data-place="medical">
+                <div class="place-card-header">
+                  <div class="place-badge health">Emergency & Care</div>
+                  <span class="place-hours">24x7 Available</span>
+                </div>
+                <div class="place-card-body">
+                  <div class="place-main-icon">🩺</div>
+                  <div class="place-card-texts">
+                    <h3>Campus Health Center (Medical Room)</h3>
+                    <p class="place-loc">📍 Near Girls Hostel (GH1)</p>
+                    <p class="place-desc">Resident medical doctor, emergency first-aid beds, basic medicines & 24/7 dedicated campus ambulance.</p>
+                  </div>
+                </div>
+                <div class="place-card-actions">
+                  <button class="place-btn-dir" data-action="dir" data-place="medical">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                    <span>Get Directions</span>
+                  </button>
+                  <button class="place-btn-map" data-action="map" data-place="medical">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/></svg>
+                    <span>View on Map</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 8. Accounts & Fees -->
+              <div class="place-card" data-cat="admin" data-place="accounts">
+                <div class="place-card-header">
+                  <div class="place-badge admin">Finance & Fees</div>
+                  <span class="place-hours">10:00 AM – 3:30 PM</span>
+                </div>
+                <div class="place-card-body">
+                  <div class="place-main-icon">💳</div>
+                  <div class="place-card-texts">
+                    <h3>Accounts Section & Fee Counters</h3>
+                    <p class="place-loc">📍 Admin Block, Ground Floor · Counters 4 & 5</p>
+                    <p class="place-desc">Fee deposit receipts, bus fee cards, hostel fee slips, scholarship clearance, and no-dues stamping.</p>
+                  </div>
+                </div>
+                <div class="place-card-actions">
+                  <button class="place-btn-dir" data-action="dir" data-place="accounts">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                    <span>Get Directions</span>
+                  </button>
+                  <button class="place-btn-map" data-action="map" data-place="accounts">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/></svg>
+                    <span>View on Map</span>
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- ============================================ -->
+          <!-- MODE 2: INTERACTIVE VISUAL CAMPUS MAP        -->
+          <!-- ============================================ -->
+          <div class="map-view-shell" id="placesMapView" style="display:none;">
+            <!-- Search bar on map -->
+            <div class="map-search-wrapper">
+              <div class="map-search-bar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#777985" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" id="mapSearchInput" placeholder="Search on map…">
+              </div>
+            </div>
+
+            <!-- Stylized Interactive Vector Campus Map -->
+            <div class="interactive-campus-map" id="campusMapArea">
+              <svg class="map-svg-canvas" viewBox="0 0 400 480" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e1e8f0" stroke-width="0.7"/>
+                  </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="#edf3f9"/>
+                <rect width="100%" height="100%" fill="url(#grid)"/>
+                
+                <!-- Main Campus Roads -->
+                <path d="M 200 480 L 200 240 Q 200 180 280 160 L 400 160" fill="none" stroke="#d5dfec" stroke-width="28" stroke-linecap="round"/>
+                <path d="M 0 240 L 400 240" fill="none" stroke="#d5dfec" stroke-width="24"/>
+                <path d="M 90 240 L 90 60 Q 90 40 180 40 L 320 40" fill="none" stroke="#d5dfec" stroke-width="18"/>
+                <circle cx="200" cy="240" r="32" fill="#d5dfec"/>
+
+                <!-- Green Parks / Trees -->
+                <rect x="25" y="140" width="50" height="70" rx="8" fill="#dcf3e5"/>
+                <rect x="220" y="50" width="80" height="60" rx="10" fill="#dcf3e5"/>
+                <rect x="250" y="320" width="120" height="90" rx="12" fill="#dcf3e5"/>
+                <circle cx="50" cy="175" r="14" fill="#c3ebcf"/>
+                <circle cx="260" cy="80" r="16" fill="#c3ebcf"/>
+                <circle cx="310" cy="365" r="22" fill="#c3ebcf"/>
+
+                <!-- Building Outlines -->
+                <rect x="25" y="60" width="85" height="55" rx="6" fill="#ccd9eb" stroke="#a0b8d7" stroke-width="2"/>
+                <rect x="250" y="60" width="75" height="50" rx="6" fill="#ccd9eb" stroke="#a0b8d7" stroke-width="2"/>
+                <rect x="155" y="160" width="90" height="55" rx="6" fill="#ccd9eb" stroke="#a0b8d7" stroke-width="2"/>
+                <rect x="20" y="270" width="80" height="50" rx="6" fill="#ccd9eb" stroke="#a0b8d7" stroke-width="2"/>
+                <rect x="20" y="380" width="85" height="60" rx="6" fill="#ccd9eb" stroke="#a0b8d7" stroke-width="2"/>
+                <rect x="250" y="260" width="90" height="50" rx="6" fill="#ccd9eb" stroke="#a0b8d7" stroke-width="2"/>
+              </svg>
+
+              <!-- Interactive Clickable Pins -->
+              <div class="map-pin-pill" style="top: 14%; left: 8%;" data-place="academic-block">
+                <span>Academic Block</span>
+              </div>
+              <div class="map-pin-pill" style="top: 15%; right: 12%;" data-place="library">
+                <span>Library</span>
+              </div>
+              <div class="map-pin-pill" style="top: 36%; left: 38%;" data-place="admin-block">
+                <span>Admin Block</span>
+              </div>
+              <div class="map-pin-pill active-pulse" style="top: 56%; left: 8%;" data-place="exam-cell">
+                <span>Exam Cell</span>
+              </div>
+              <div class="map-pin-pill" style="top: 78%; left: 8%;" data-place="hostel">
+                <span>Hostel</span>
+              </div>
+              <div class="map-pin-pill" style="top: 56%; right: 10%;" data-place="cafeteria">
+                <span>Cafeteria</span>
+              </div>
+              <div class="map-pin-pill" style="top: 80%; right: 12%;" data-place="medical">
+                <span>Medical Center</span>
+              </div>
+              <div class="map-pin-pill" style="top: 36%; right: 16%;" data-place="accounts">
+                <span>Accounts</span>
+              </div>
+
+              <!-- My Location Pulsing Dot -->
+              <div class="my-location-dot" style="top: 48%; left: 47%;" title="You are here">
+                <span class="pulse-wave"></span>
+                <span class="core-dot"></span>
+              </div>
+            </div>
+
+            <!-- Bottom Sheet / Selected Place Card -->
+            <div class="map-bottom-sheet" id="mapBottomSheet">
+              <div class="sheet-drag-handle"></div>
+              <div class="place-info-row">
+                <div class="place-icon-circle" id="sheetIcon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div class="place-details">
+                  <h3 id="sheetTitle">Exam Cell</h3>
+                  <p id="sheetSubtitle">Block B, Ground Floor</p>
+                </div>
+              </div>
+              <button class="btn-primary-block" id="getDirectionsBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.3"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                <span>Get Directions</span>
+              </button>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ============================================== -->
+        <!-- SCREEN 5: PROCEDURES (Image 1 - Screen 5) -->
+        <!-- ============================================== -->
+        <section class="screen" id="screen-procedures">
+          <header class="sub-header">
+            <button class="back-arrow-btn" data-go="buddy-home" aria-label="Back">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <h1 class="sub-header-title">Procedures</h1>
+            <div style="width: 32px;"></div>
+          </header>
+
+          <div class="screen-scroll">
+            <div class="screen-intro-banner">
+              <h2>Step-by-Step Guides</h2>
+              <p>Everything you need for university applications & certificates.</p>
+            </div>
+
+            <div class="procedures-list">
+              <!-- 1. Bonafide Certificate -->
+              <div class="procedure-item-card" data-proc="bonafide">
+                <div class="proc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg></div>
+                <div class="proc-info">
+                  <h3>Bonafide Certificate</h3>
+                  <p>Step-by-step guide</p>
+                </div>
+                <div class="proc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#777985" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></div>
+              </div>
+
+              <!-- 2. ID Card Re-issue -->
+              <div class="procedure-item-card" data-proc="id-card">
+                <div class="proc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><line x1="15" y1="8" x2="17" y2="8"/><line x1="15" y1="12" x2="17" y2="12"/></svg></div>
+                <div class="proc-info">
+                  <h3>ID Card Re-issue</h3>
+                  <p>How to apply</p>
+                </div>
+                <div class="proc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#777985" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></div>
+              </div>
+
+              <!-- 3. Leave Application -->
+              <div class="procedure-item-card" data-proc="leave">
+                <div class="proc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg></div>
+                <div class="proc-info">
+                  <h3>Leave Application</h3>
+                  <p>Procedure & rules</p>
+                </div>
+                <div class="proc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#777985" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></div>
+              </div>
+
+              <!-- 4. Scholarship Application -->
+              <div class="procedure-item-card" data-proc="scholarship">
+                <div class="proc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
+                <div class="proc-info">
+                  <h3>Scholarship Application</h3>
+                  <p>Documents & process</p>
+                </div>
+                <div class="proc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#777985" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></div>
+              </div>
+
+              <!-- 5. Hostel Allotment -->
+              <div class="procedure-item-card" data-proc="hostel">
+                <div class="proc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+                <div class="proc-info">
+                  <h3>Hostel Allotment</h3>
+                  <p>Steps & information</p>
+                </div>
+                <div class="proc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#777985" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></div>
+              </div>
+
+              <!-- 6. Fee Payment -->
+              <div class="procedure-item-card" data-proc="fee">
+                <div class="proc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div>
+                <div class="proc-info">
+                  <h3>Fee Payment</h3>
+                  <p>How to pay fees</p>
+                </div>
+                <div class="proc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#777985" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================== -->
+        <!-- SCREEN 6: WHO TO CONTACT? (Image 1 - Screen 6) -->
+        <!-- ============================================== -->
+        <section class="screen" id="screen-contacts">
+          <header class="sub-header">
+            <button class="back-arrow-btn" data-go="buddy-home" aria-label="Back">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <h1 class="sub-header-title">Who to Contact?</h1>
+            <div style="width: 32px;"></div>
+          </header>
+
+          <div class="screen-scroll">
+            <!-- Dropdown selector: "What do you need help with?" -->
+            <div class="contact-selector-card">
+              <label for="contactIssueSelect" class="selector-label">What do you need help with?</label>
+              <div class="custom-select-wrapper">
+                <select id="contactIssueSelect">
+                  <option value="exam" selected>Examination Related Issue</option>
+                  <option value="admin">Bonafide & Certificates</option>
+                  <option value="hostel">Hostel & Accommodation</option>
+                  <option value="transport">Bus & Transport Help</option>
+                  <option value="erp">ERP & Student Portal Login</option>
+                  <option value="fees">Fees & Accounts</option>
+                  <option value="ragging">Anti-Ragging / Student Discipline</option>
+                  <option value="medical">Medical Room & Emergency</option>
+                </select>
+                <div class="select-chevron">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dynamic Recommended Contact Card -->
+            <div class="recommended-contact-card" id="contactResultCard">
+              <span class="recommend-tag">You should contact</span>
+              <h2 class="contact-person-title" id="contactTitle">Controller of Examinations</h2>
+              <p class="contact-office-sub" id="contactOffice">Examination Cell, Admin Block</p>
+              
+              <div class="contact-info-list">
+                <a href="tel:01352694200" class="contact-info-row" id="contactPhoneRow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span id="contactPhoneText">0135-2694200 / +91-9258126944</span>
+                </a>
+                <a href="mailto:coe@dbuu.ac.in" class="contact-info-row" id="contactEmailRow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  <span id="contactEmailText">coe@dbuu.ac.in</span>
+                </a>
+                <div class="contact-info-row static">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span id="contactTimingText">10:00 AM – 5:00 PM (Mon to Sat)</span>
+                </div>
+              </div>
+
+              <button class="btn-primary-block" id="contactGetDirectionsBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.3"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                <span>Get Directions</span>
+              </button>
+            </div>
+
+            <section class="hostel-directory" id="hostelDirectory" hidden aria-label="Hostel directory">
+              <div class="hostel-directory-head">
+                <div><span class="recommend-tag">Verified hostel details</span><h2>Hostel Directory</h2></div>
+                <span class="hostel-gate-time">Gate closes 9:30 PM</span>
+              </div>
+              <p class="hostel-office-note"><strong>Chief Warden:</strong> Mr Sundar Lal Saini · BH3, Room No. 001, Ground Floor · +91-9105057487</p>
+              <div class="hostel-blocks">
+                <article><h3>Boys Hostels</h3><p><b>BH1</b> · Narendra Khatri &amp; Vipin Kumar<br><a href="tel:+919105057115">+91-9105057115</a> · <a href="tel:+917351765495">+91-7351765495</a></p><p><b>BH2</b> · Puneet Tyagi &amp; Arvind Kumar<br><a href="tel:+916395255050">+91-6395255050</a> · <a href="tel:+919105057113">+91-9105057113</a></p><p><b>BH3</b> · Aashish Kumar &amp; Monu Kumar<br><a href="tel:+917351536484">+91-7351536484</a> · <a href="tel:+919105057846">+91-9105057846</a></p><p><b>BH4</b> · Rajveer Singh<br><span class="number-check">Number to verify: 915057114</span> · <a href="tel:+917505974434">+91-7505974434</a></p></article>
+                <article><h3>Girls Hostels</h3><p><b>GH1</b> · Savitri Devi &amp; Nimra Devi<br><a href="tel:+919105057112">+91-9105057112</a> · <a href="tel:+918218412672">+91-8218412672</a></p><p><b>GH2</b> · Ms. Chandrakala<br><a href="tel:+918273448368">+91-8273448368</a></p></article>
+              </div>
+            </section>
+
+            <!-- Other Helpful Contacts Section -->
+            <div class="other-contacts-box">
+              <h3 class="box-heading">Other Helpful Contacts</h3>
+              <div class="other-contact-item" data-dept="welfare">
+                <div class="oc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
+                <span>Student Welfare Office</span>
+                <svg class="oc-chevron" viewBox="0 0 24 24" fill="none" stroke="#777985" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+              </div>
+              <div class="other-contact-item" data-dept="erp">
+                <div class="oc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+                <span>ERP Support Desk</span>
+                <svg class="oc-chevron" viewBox="0 0 24 24" fill="none" stroke="#777985" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+              </div>
+              <div class="other-contact-item" data-dept="warden">
+                <div class="oc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+                <span>Chief Hostel Warden</span>
+                <svg class="oc-chevron" viewBox="0 0 24 24" fill="none" stroke="#777985" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================== -->
+        <!-- SCREEN 7: IMPORTANT UPDATES (Image 1 - Screen 7) -->
+        <!-- ============================================== -->
+        <section class="screen" id="screen-updates">
+          <header class="sub-header">
+            <button class="back-arrow-btn" data-go="buddy-home" aria-label="Back">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <h1 class="sub-header-title">Important Updates</h1>
+            <div style="width: 32px;"></div>
+          </header>
+
+          <div class="screen-scroll">
+            <!-- Filter Pills [All, Academic, Events, General] -->
+            <div class="updates-filter-tabs">
+              <button class="filter-pill active" data-filter="all">All</button>
+              <button class="filter-pill" data-filter="academic">Academic</button>
+              <button class="filter-pill" data-filter="events">Events</button>
+              <button class="filter-pill" data-filter="general">General</button>
+            </div>
+
+            <!-- List of Updates with Calendar Icons and Dates (Matching Image 1) -->
+            <div class="updates-list" id="updatesList">
+              <!-- Notice 1 -->
+              <div class="update-card-item" data-category="academic">
+                <div class="notice-icon-box red">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#d9383a" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                </div>
+                <div class="notice-details">
+                  <h3>Mid Semester Examination Schedule Released</h3>
+                  <p class="notice-desc">All B.Tech, BCA, B.Pharm & MBA students check your date-sheet.</p>
+                </div>
+                <time class="notice-date">08 May 2024</time>
+              </div>
+
+              <!-- Notice 2 -->
+              <div class="update-card-item" data-category="general">
+                <div class="notice-icon-box blue">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                </div>
+                <div class="notice-details">
+                  <h3>Last Date to Apply for Bonafide Certificate</h3>
+                  <p class="notice-desc">Submit requests at Admin Block Ground Floor before 4:00 PM.</p>
+                </div>
+                <time class="notice-date">12 May 2024</time>
+              </div>
+
+              <!-- Notice 3 -->
+              <div class="update-card-item" data-category="academic">
+                <div class="notice-icon-box purple">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#673ab7" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>
+                </div>
+                <div class="notice-details">
+                  <h3>Orientation Program for New Students</h3>
+                  <p class="notice-desc">Welcome ceremony at the Central Auditorium for 2024 batch.</p>
+                </div>
+                <time class="notice-date">15 May 2024</time>
+              </div>
+
+              <!-- Notice 4 -->
+              <div class="update-card-item" data-category="general">
+                <div class="notice-icon-box green">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#1b9952" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                </div>
+                <div class="notice-details">
+                  <h3>Fee Payment Last Date (Without Late Fee)</h3>
+                  <p class="notice-desc">Pay through ERP student portal or Accounts counter.</p>
+                </div>
+                <time class="notice-date">20 May 2024</time>
+              </div>
+
+              <!-- Notice 5 -->
+              <div class="update-card-item" data-category="events">
+                <div class="notice-icon-box teal">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#009688" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <div class="notice-details">
+                  <h3>Yoga Workshop (Open for All)</h3>
+                  <p class="notice-desc">Sports ground pavilion, 6:30 AM. Special certified trainer.</p>
+                </div>
+                <time class="notice-date">22 May 2024</time>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================== -->
+        <!-- SCREEN 8: TIMETABLE (from bottom nav) -->
+        <!-- ============================================== -->
+        <section class="screen" id="screen-timetable">
+          <header class="sub-header">
+            <button class="back-arrow-btn" data-go="home" aria-label="Back">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <h1 class="sub-header-title">Timetable</h1>
+            <div style="width: 32px;"></div>
+          </header>
+
+          <div class="screen-scroll">
+            <div class="tt-profile-strip">
+              <div>
+                <strong>B.Tech CSE · Sem IV · Sec A</strong>
+                <small>Class Counselor: Dr. Arvind Verma</small>
+              </div>
+              <span class="tt-badge">Today: Monday</span>
+            </div>
+
+            <!-- Day Selector Tabs -->
+            <div class="day-tabs-slider">
+              <button class="day-tab active" data-day="Mon">Mon</button>
+              <button class="day-tab" data-day="Tue">Tue</button>
+              <button class="day-tab" data-day="Wed">Wed</button>
+              <button class="day-tab" data-day="Thu">Thu</button>
+              <button class="day-tab" data-day="Fri">Fri</button>
+              <button class="day-tab" data-day="Sat">Sat</button>
+            </div>
+
+            <!-- Schedule Timeline -->
+            <div class="tt-timeline" id="timetableSchedule">
+              <div class="tt-slot done">
+                <div class="slot-time">09:00 AM<small>10:00 AM</small></div>
+                <div class="slot-card">
+                  <span class="slot-type">Lecture</span>
+                  <h4>Database Management Systems</h4>
+                  <p>Prof. Anjali Negi · Room 301, Block B</p>
+                </div>
+              </div>
+
+              <div class="tt-slot active">
+                <div class="slot-time">10:00 AM<small>11:00 AM</small></div>
+                <div class="slot-card active">
+                  <div class="live-tag">ONGOING CLASS</div>
+                  <h4>Design & Analysis of Algorithms</h4>
+                  <p>Prof. Rajesh Sharma · Room 204, Block B</p>
+                </div>
+              </div>
+
+              <div class="tt-slot">
+                <div class="slot-time">11:15 AM<small>01:15 PM</small></div>
+                <div class="slot-card">
+                  <span class="slot-type lab">Practical Lab</span>
+                  <h4>Operating Systems Lab</h4>
+                  <p>Lab 4, Computer Center, Ground Floor</p>
+                </div>
+              </div>
+
+              <div class="tt-slot break">
+                <div class="slot-time">01:15 PM<small>02:00 PM</small></div>
+                <div class="slot-card lunch">
+                  <span>🍱 Lunch Break · Cafeteria & Ground</span>
+                </div>
+              </div>
+
+              <div class="tt-slot">
+                <div class="slot-time">02:00 PM<small>03:00 PM</small></div>
+                <div class="slot-card">
+                  <span class="slot-type">Lecture</span>
+                  <h4>Software Engineering</h4>
+                  <p>Dr. P.K. Rawat · Room 204, Block B</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================== -->
+        <!-- SCREEN 9: ASK QUERY / HELPDESK (from bottom nav) -->
+        <!-- ============================================== -->
+        <section class="screen" id="screen-query">
+          <header class="sub-header">
+            <button class="back-arrow-btn" data-go="home" aria-label="Back">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <h1 class="sub-header-title">Ask Query</h1>
+            <div style="width: 32px;"></div>
+          </header>
+
+          <div class="screen-scroll">
+            <div class="screen-intro-banner">
+              <h2>Student Helpdesk</h2>
+              <p>Submit your grievance or query directly to university administration.</p>
+            </div>
+
+            <form class="query-form-card" id="querySubmitForm">
+              <div class="form-group">
+                <label>Department / Subject</label>
+                <select required id="queryDept">
+                  <option value="exam">Examination & Result Cell</option>
+                  <option value="erp">ERP Portal & Login Support</option>
+                  <option value="accounts">Accounts & Fee Receipts</option>
+                  <option value="hostel">Hostel & Mess Committee</option>
+                  <option value="transport">Bus & Route In-charge</option>
+                  <option value="academics">Dean / HOD Academics</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Urgency Level</label>
+                <div class="radio-pill-group">
+                  <label><input type="radio" name="urgency" value="normal" checked> <span>Normal</span></label>
+                  <label><input type="radio" name="urgency" value="high"> <span>High Priority</span></label>
+                  <label><input type="radio" name="urgency" value="urgent"> <span>Urgent</span></label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Describe Your Query</label>
+                <textarea rows="4" required placeholder="Explain your question or problem clearly…" id="queryText"></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary-block">Submit Ticket to University</button>
+            </form>
+
+            <div class="query-status-note">
+              <strong>Need Instant Answers?</strong>
+              <p>Try asking <a href="#" data-go="chat">DBUU Buddy AI</a> for immediate resolution without waiting for ticket replies.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================== -->
+        <!-- SCREEN 10: PROFILE (from bottom nav) -->
+        <!-- ============================================== -->
+        <section class="screen" id="screen-profile">
+          <header class="sub-header">
+            <button class="back-arrow-btn" data-go="home" aria-label="Back">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <h1 class="sub-header-title">Student Profile</h1>
+            <div style="width: 32px;"></div>
+          </header>
+
+          <div class="screen-scroll">
+            <div class="profile-hero-card">
+              <div class="profile-avatar-big">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=160&auto=format&fit=crop&q=80" alt="Sahil" id="profileImg">
+              </div>
+              <h2 id="profileName">Sahil Sharma</h2>
+              <span class="roll-badge">Roll: DBUU/2023/BTECH/042</span>
+              <p class="course-text">B.Tech - Computer Science & Engineering (Sem IV)</p>
+            </div>
+
+            <div class="profile-stats-grid">
+              <div class="stat-box">
+                <span class="stat-val">82.14%</span>
+                <span class="stat-lbl">Attendance</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-val">8.4</span>
+                <span class="stat-lbl">CGPA</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-val">Day Scholar</span>
+                <span class="stat-lbl">Category</span>
+              </div>
+            </div>
+
+            <div class="profile-details-list">
+              <div class="pdetail-row">
+                <span class="pdetail-key">University Enrolment No</span>
+                <strong class="pdetail-val">2301040889</strong>
+              </div>
+              <div class="pdetail-row">
+                <span class="pdetail-key">School / Faculty</span>
+                <strong class="pdetail-val">School of Computing</strong>
+              </div>
+              <div class="pdetail-row">
+                <span class="pdetail-key">Registered Email</span>
+                <strong class="pdetail-val">sahil.sharma@dbuu.ac.in</strong>
+              </div>
+              <div class="pdetail-row">
+                <span class="pdetail-key">Emergency Contact</span>
+                <strong class="pdetail-val">+91-9876543210 (Father)</strong>
+              </div>
+            </div>
+
+            <div class="university-badge-card">
+              <img src="https://www.dbuu.ac.in/wp-content/themes/dbuu/assets/images/logo.png" alt="DBUU Logo" class="dbuu-official-logo" onerror="this.style.display='none'">
+              <div>
+                <strong>Dev Bhoomi Uttarakhand University</strong>
+                <p>Manduwala, Dehradun, Uttarakhand - 248007</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div> <!-- end app-viewport -->
+
+      <!-- ============================================== -->
+      <!-- PERSISTENT BOTTOM NAVIGATION (Matches Screenshot) -->
+      <!-- ============================================== -->
+      <nav class="bottom-nav-bar" id="bottomNav">
+        <button class="nav-tab active" data-go="home">
+          <div class="nav-tab-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          </div>
+          <span>Home</span>
+        </button>
+
+        <button class="nav-tab" data-go="timetable">
+          <div class="nav-tab-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg>
+          </div>
+          <span>Time Table</span>
+        </button>
+
+        <button class="nav-tab" data-go="query">
+          <div class="nav-tab-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </div>
+          <span>Ask Query</span>
+        </button>
+
+        <button class="nav-tab" data-go="profile">
+          <div class="nav-tab-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <span>Profile</span>
+        </button>
+      </nav>
+
+      <!-- Toast Feedback Popup -->
+      <div class="app-toast" id="appToast"></div>
+
+      <!-- Detail Modal (For Procedure Steps & Directions) -->
+      <div class="modal-backdrop" id="detailModal">
+        <div class="modal-sheet">
+          <div class="modal-header">
+            <h3 id="modalTitle">Procedure Details</h3>
+            <button class="modal-close-btn" id="modalCloseBtn">&times;</button>
+          </div>
+          <div class="modal-body" id="modalBody">
+            <!-- Injected dynamically via JS -->
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- end device-shell -->
+  </div> <!-- end phone-wrapper -->
+
+  <script src="app.js"></script>
+</body>
+</html>
