@@ -12,7 +12,7 @@
 
   const DBUU_DATA = {
     user: {
-      name: 'Sahil Sharma',
+      name: 'Sahil ',
       greeting: 'SAHIL',
       roll: 'DBUU/2023/BTECH/042',
       enrolment: '2301040889',
@@ -26,14 +26,14 @@
     places: {
       'exam-cell': {
         name: 'Exam Cell (COE Office)',
-        sub: 'Block B, Ground Floor',
+        sub: 'Block A, Ground Floor',
         desc: 'Controller of Examinations Office handles semester date-sheets, admit cards, marksheet verification, and revaluation forms.',
         timing: '10:00 AM – 5:00 PM (Mon to Sat)',
         directions: [
           'Enter through Main University Gate.',
           'Walk straight along the Central Boulevard past the flag post.',
-          'Enter Block B through the main glass entrance.',
-          'Take the left corridor on the Ground Floor; Exam Cell is Room 104.'
+          'Enter Block A through the main glass entrance.',
+          'Take the left corridor on the Ground Floor; Exam Cell is Room 1003.'
         ]
       },
       'admin-block': {
@@ -42,32 +42,31 @@
         desc: 'Student Administration handles Bonafide certificates, fee counter, admission verification, and registrar services.',
         timing: '10:00 AM – 4:00 PM (Mon to Fri)',
         directions: [
-          'Located directly opposite the University Central Fountain.',
+          'Located Exactly oppsite to the main gate.',
           'Walk up the main stairs into the reception lobby.',
           'Counters 1-3 handle Student Certificates & Bonafide.',
           'Counter 4 handles Fee Receipts & Accounts.'
         ]
       },
       'academic-block': {
-        name: 'Academic Block (School of Computing)',
-        sub: 'Block A & B, Floors 1–3',
+        name: 'Academic Block (School of engineering  Computing)',
+        sub: 'Block A , Floors 1–3',
         desc: 'Contains CSE lecture halls, AI/ML Labs, Computer Center, and Faculty & HOD cabins.',
         timing: '8:45 AM – 4:30 PM (Mon to Sat)',
         directions: [
           'Pass the Admin block towards the north-west quadrant.',
-          'Labs 1-4 are on Ground Floor; Lecture rooms 201-208 on 2nd Floor.',
+          'Labs 1-2 are on Ground Floor; Lecture rooms 1001-1020 on ground Floor.',
           'HOD CSE Office is Room 210, 2nd Floor.'
         ]
       },
       'library': {
         name: 'Central Knowledge Center (Library)',
-        sub: 'Block C, 1st & 2nd Floor',
+        sub: 'Block A, 2nd Floor',
         desc: 'Houses 50,000+ volumes, digital IEEE/Springer journals, study carrels, and discussion rooms.',
         timing: '8:00 AM – 8:00 PM (Everyday)',
         directions: [
-          'Cross the Central Lawn towards Block C.',
-          'Take the staircase to the 1st Floor entrance.',
-          'Scan your student ID barcode at the electronic turnstile.'
+          'Cross the Central Lawn.',
+          'Take the staircase to the 2ndFloor entrance.',
         ]
       },
       'hostel': {
@@ -87,8 +86,8 @@
         desc: 'Spacious multi-cuisine food court serving fresh snacks, meals, juices, and hot beverages.',
         timing: '8:30 AM – 7:30 PM (All days)',
         directions: [
-          'Situated adjacent to the Basketball & Badminton courts.',
-          'Multiple food stalls and indoor/outdoor seating available.'
+          'Situated adjacent to the Basketball & volleyball courts.',
+          'Multiple food stalls and indoor seating available.'
         ]
       },
       'medical': {
@@ -109,8 +108,8 @@
         timing: '10:00 AM – 3:30 PM (Mon to Fri)',
         directions: [
           'Enter Admin Block lobby through the main glass doors.',
-          'Proceed straight to the front service counter.',
-          'Counters 4 and 5 are designated for Student Accounts & Cash/Card transactions.'
+          'take the 2nd left from the admin  block .',
+          
         ]
       }
     },
