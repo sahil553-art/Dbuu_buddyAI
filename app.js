@@ -14,10 +14,10 @@
     user: {
       name: 'Sahil ',
       greeting: 'SAHIL',
-      roll: 'DBUU/2023/BTECH/042',
+      roll: '26BTCSE0114',
       enrolment: '2301040889',
       course: 'B.Tech Computer Science & Engineering',
-      sem: 'Semester IV · Section A',
+      sem: 'Semester I · Section B',
       attendance: 82.14,
       cgpa: '8.4',
       type: 'Day Scholar'
@@ -56,7 +56,7 @@
         directions: [
           'Pass the Admin block towards the north-west quadrant.',
           'Labs 1-2 are on Ground Floor; Lecture rooms 1001-1020 on ground Floor.',
-          'HOD CSE Office is Room 210, 2nd Floor.'
+          'HOD CSE Office is Room 1020, 2nd Floor.'
         ]
       },
       'library': {
@@ -835,7 +835,7 @@
         text: `The <strong>School of Computing (CSE Department)</strong> is located across Blocks A & B:
 • <strong>Computer Labs 1–4:</strong> Block B, Ground Floor (AI/ML Lab, Cloud Lab, Data Structures Lab)
 • <strong>Lecture Rooms:</strong> Rooms 201–208 on 2nd Floor
-• <strong>HOD CSE Office:</strong> Room 210, 2nd Floor, Block B
+• <strong>HOD CSE Office:</strong> Room 210, 2nd Floor, Block A
 • <strong>Faculty Cabins:</strong> 3rd Floor corridors`,
         location: 'Block A & B (HOD Office: Room 210, 2nd Floor)',
         timing: '8:45 AM – 4:30 PM (Mon to Sat)',
@@ -960,7 +960,7 @@
     if (q.includes('exam') || q.includes('coe') || q.includes('result') || q.includes('datesheet') || q.includes('date sheet') || q.includes('marksheet') || q.includes('admit card') || q.includes('hall ticket') || q.includes('revaluation')) {
       return {
         text: 'The <strong>Controller of Examinations (COE)</strong> oversees examination schedules, university date-sheets, admit cards, and marks verification.',
-        location: 'Examination Cell, Block B Ground Floor (Room 104)',
+        location: 'Examination Cell, Block A Ground Floor (Room 104)',
         timing: '10:00 AM – 5:00 PM (Mon to Sat)',
         actions: [
           {
